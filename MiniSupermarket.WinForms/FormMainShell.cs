@@ -125,7 +125,7 @@ namespace MiniSupermarket.WinForms
         {
             if (!IsRole("Admin"))
             {
-                DenyAction("Bạn không có quyền xem dữ liệu tài chính của siêu thị!");
+                DenyAction("Bạn không có quyền xem dữ liệu tài chính của cửa hàng VietsGreen!");
                 return;
             }
             OpenChildForm(new FormQuickReport(), "BÁO CÁO DOANH THU & HIỆU SUẤT", btnReports);

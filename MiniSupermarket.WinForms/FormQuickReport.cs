@@ -13,7 +13,7 @@ namespace MiniSupermarket.WinForms
         {
             if (!string.Equals(SessionManager.CurrentRole, "Admin", StringComparison.OrdinalIgnoreCase))
             {
-                MessageBox.Show("Bạn không có quyền xem dữ liệu tài chính của siêu thị!", "Từ chối",
+                MessageBox.Show("Bạn không có quyền xem dữ liệu tài chính của cửa hàng VietsGreen!", "Từ chối",
                     MessageBoxButtons.OK, MessageBoxIcon.Stop);
                 return;
             }

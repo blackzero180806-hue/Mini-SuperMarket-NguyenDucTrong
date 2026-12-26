@@ -30,7 +30,7 @@
                 ForeColor = forest,
                 Font = new Font("Segoe UI Emoji", 21F),
                 TextAlign = ContentAlignment.MiddleCenter,
-                Text = "🛒"
+                Text = "🥬"
             };
             var brandCategory = new Label
             {
@@ -38,15 +38,15 @@
                 Size = new Size(224, 25),
                 ForeColor = Color.FromArgb(240, 192, 108),
                 Font = new Font("Segoe UI", 11F, FontStyle.Bold),
-                Text = "Bách hóa Tổng hợp"
+                Text = "Nông sản Sạch"
             };
             var brandName = new Label
             {
                 Location = new Point(26, 176),
                 Size = new Size(228, 58),
                 ForeColor = Color.White,
-                Font = new Font("Segoe UI", 30F, FontStyle.Bold),
-                Text = "Thiên Ân"
+                Font = new Font("Segoe UI", 26F, FontStyle.Bold),
+                Text = "VietsGreen"
             };
             var brandDescription = new Label
             {
@@ -54,7 +54,7 @@
                 Size = new Size(224, 126),
                 ForeColor = Color.FromArgb(215, 232, 223),
                 Font = new Font("Segoe UI", 11F),
-                Text = "Phát triển Hệ thống Quản lý Bán lẻ và Theo dõi Hàng tồn kho theo thời gian thực"
+                Text = "Phát triển Giải pháp Phần mềm Bán lẻ và Kiểm soát Hàng tồn kho tự động"
             };
             brandPanel.Controls.AddRange(new Control[] { brandIcon, brandCategory, brandName, brandDescription });
 
@@ -148,7 +148,7 @@
             MaximizeBox = false;
             Name = "FormLogin";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Đăng nhập - Bách hóa Tổng hợp Thiên Ân";
+            Text = "Đăng nhập - Cửa hàng Nông sản Sạch VietsGreen";
             Controls.AddRange(new Control[]
             {
                 brandPanel, lblTitle, lblUser, txtUser, lblPass, txtPass, chkShowPassword, btnLogin, lblStatus

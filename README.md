@@ -1,6 +1,6 @@
-# 🛒 HỆ THỐNG QUẢN LÝ BÁN LẺ & THEO DÕI TỒN KHO THỜI GIAN THỰC
+# 🥬 PHÁT TRIỂN GIẢI PHÁP PHẦN MỀM BÁN LẺ & KIỂM SOÁT HÀNG TỒN KHO TỰ ĐỘNG
 
-## Cửa hàng Bách hóa Tổng hợp Thiên Ân
+## Cửa hàng Nông sản Sạch VietsGreen
 
 > **Môn học:** Lập trình Ứng dụng .NET Core (Mã môn: 229162)  
 > **Bài thực hành:** RESTful Web API, SQL Server, Entity Framework Core Code-First, JWT/RBAC, Validation & WinForms Client
@@ -26,9 +26,9 @@ Dự án được tổ chức theo mô hình phân tầng chuẩn mực gồm 2 
 
 ---
 
-## 🗃️ 3. Cơ sở dữ liệu Thiên Ân
+## 🗃️ 3. Cơ sở dữ liệu VietsGreen
 
-Database mặc định: `PhamDongMiniSupermarketDb`. EF Core migrations tạo sáu bảng:
+Database mặc định: `VietsGreenDb`. EF Core migrations tạo sáu bảng:
 
 - `Users`: tài khoản nhân viên, mật khẩu đã băm, vai trò và trạng thái.
 - `Categories`: danh mục hàng hóa.
@@ -67,7 +67,7 @@ dotnet ef database update
 ## 📂 5. Cấu trúc Solution & Các phân hệ đã hoàn thành
 
 ```text
-Mini-SuperMarket-PhamDong/
+Mini-SuperMarket-NguyenDucTrong/
 │
 ├── MiniSupermarket.API/                # Dự án Backend Web API
 │   ├── Models/
@@ -103,7 +103,7 @@ Mini-SuperMarket-PhamDong/
 ## 🚀 6. Hướng dẫn Chạy và Kiểm thử Dự án
 
 ### Cách chạy đồng thời cả 2 Project trên Visual Studio
-1. Mở tệp `Mini-SuperMarket-PhamDong.sln` bằng Visual Studio.
+1. Mở tệp `Mini-SuperMarket-NguyenDucTrong.sln` bằng Visual Studio.
 2. Nhấp chuột phải vào tên Solution (trên cùng) -> chọn **Properties**.
 3. Chọn mục **Startup Project** -> tích chọn **Multiple startup projects**.
 4. Thiết lập cột **Action** cho cả 2 project thành **Start**:
@@ -117,7 +117,7 @@ Mini-SuperMarket-PhamDong/
 
 ## 👨‍💻 7. Tác giả
 
-- **Họ tên sinh viên:** Phạm Đông
+- **Họ tên sinh viên:** Nguyễn Đức Trọng
 - **Mã sinh viên:** 2124110247
 - **Lớp học phần:** CCQ2411G
 
@@ -133,7 +133,7 @@ Mini-SuperMarket-PhamDong/
   - `FormBorderStyle = None`
   - `Dock = Fill`
 - Khi chuyển form, form con hiện tại được đóng và giải phóng trước khi form mới được thêm vào vùng chứa.
-- Màn hình đăng nhập và thanh bên dùng tên Bách hóa Tổng hợp Thiên Ân. Nút menu đang chọn có nền xanh lá, còn tiêu đề Header hiển thị tên màn hình đang mở.
+- Màn hình đăng nhập và thanh bên dùng tên Cửa hàng Nông sản Sạch VietsGreen. Nút menu đang chọn có nền xanh lá, còn tiêu đề Header hiển thị tên màn hình đang mở.
 
 ## Form con động
 

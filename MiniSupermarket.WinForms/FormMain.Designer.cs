@@ -31,7 +31,7 @@ namespace MiniSupermarket.WinForms
             lblTitle.Name = "lblTitle";
             lblTitle.Size = new Size(380, 40);
             lblTitle.TabIndex = 0;
-            lblTitle.Text = "HỆ THỐNG QUẢN LÝ SIÊU THỊ MINI";
+            lblTitle.Text = "CỬA HÀNG NÔNG SẢN SẠCH VIETSGREEN";
             lblTitle.TextAlign = ContentAlignment.MiddleCenter;
             // 
             // btnCategories
@@ -68,7 +68,7 @@ namespace MiniSupermarket.WinForms
             MaximizeBox = false;
             Name = "FormMain";
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Mini Supermarket - Trang chủ";
+            Text = "VietsGreen - Trang chủ";
             ResumeLayout(false);
         }
     }

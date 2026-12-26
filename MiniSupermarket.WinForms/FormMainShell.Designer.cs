@@ -41,7 +41,7 @@ namespace MiniSupermarket.WinForms
             panelSidebar.Width = 230;
             panelSidebar.BackColor = Color.FromArgb(18, 48, 42);
 
-            lblLogo.Text = "Bách hóa Tổng hợp\nThiên Ân";
+            lblLogo.Text = "Nông sản Sạch\nVietsGreen";
             lblLogo.ForeColor = Color.White;
             lblLogo.Font = new Font("Segoe UI", 14F, FontStyle.Bold);
             lblLogo.Dock = DockStyle.Top;
@@ -107,7 +107,7 @@ namespace MiniSupermarket.WinForms
             Controls.Add(panelSidebar);
             ClientSize = new Size(1280, 720);
             StartPosition = FormStartPosition.CenterScreen;
-            Text = "Bách hóa Tổng hợp Thiên Ân | Quản lý bán lẻ và tồn kho";
+            Text = "Cửa hàng Nông sản Sạch VietsGreen | Bán lẻ và Kiểm soát Tồn kho";
             Load += FormMainShell_Load;
             ResumeLayout(false);
         }

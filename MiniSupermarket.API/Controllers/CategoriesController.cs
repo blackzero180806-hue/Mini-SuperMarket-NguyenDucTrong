@@ -109,7 +109,7 @@ namespace MiniSupermarket.API.Controllers
         [Authorize(Roles = "Admin")]
         public IActionResult GetAdminDashboard()
         {
-            return Ok(new { message = "Chào mừng Admin! Bạn có toàn quyền quản trị hệ thống siêu thị mini." });
+            return Ok(new { message = "Chào mừng Admin! Bạn có toàn quyền quản trị hệ thống Cửa hàng Nông sản Sạch VietsGreen." });
         }
 
         // 8. Kiểm tra quyền chung cho nhân viên (Cả Admin và Cashier đều gọi được)
